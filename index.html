@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe - Interactive Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Tic Tac Toe</h1>
+        <p class="subtitle" id="modeSubtitle">
+          Play interactively against the AI
+        </p>
+      </header>
+
+      <div class="mode-selector">
+        <button class="mode-btn active" id="aiModeBtn" data-mode="ai">
+          Play vs AI
+        </button>
+        <button class="mode-btn" id="playerModeBtn" data-mode="player">
+          2 Players
+        </button>
+      </div>
+
+      <div class="game-stats">
+        <div class="stat-box">
+          <span class="stat-label" id="player1Label">You (X)</span>
+          <span class="stat-value" id="player1Score">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Draws</span>
+          <span class="stat-value" id="drawScore">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label" id="player2Label">AI (O)</span>
+          <span class="stat-value" id="player2Score">0</span>
+        </div>
+      </div>
+
+      <div class="game-info">
+        <div class="status" id="gameStatus">Your Turn</div>
+        <div class="turn-indicator" id="turnIndicator">
+          <span class="indicator-dot active"></span> You are playing
+        </div>
+      </div>
+
+      <div class="game-board" id="gameBoard">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+
+      <button class="reset-btn" id="resetBtn">New Game</button>
+      <button class="clear-stats-btn" id="clearStatsBtn">
+        Clear Statistics
+      </button>
+
+      <div class="game-rules">
+        <h3>How to Play:</h3>
+        <ul>
+          <li>Select your preferred game mode: Play vs AI or 2 Players</li>
+          <li>Click on any empty cell to make your move (X)</li>
+          <li>
+            First to get 3 in a row (horizontal, vertical, or diagonal) wins
+          </li>
+          <li id="ruleMsg">Try to beat the AI! 🤖</li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
